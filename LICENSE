@@ -1,38 +1,21 @@
-Copyright (c) 2026 Sambhav Dwivedi. All Rights Reserved.
+MIT License
 
-This software and all associated source code, design assets, documentation,
-and related files (collectively, the "Software") are the exclusive property
-of the author.
+Copyright (c) 2026 Sambhav Dwivedi
 
-No part of this Software may be reproduced, distributed, transmitted,
-sublicensed, modified, reverse-engineered, or used in any form or by any
-means — electronic, mechanical, photocopying, recording, or otherwise —
-without the prior written permission of the author.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-The following actions are strictly prohibited without explicit written
-authorization:
-
-  · Using this Software, in whole or in part, in any personal, commercial,
-    academic, or open-source project.
-
-  · Copying, forking, or redistributing the source code or compiled binaries.
-
-  · Modifying, adapting, or creating derivative works based on this Software.
-
-  · Removing or altering any copyright notices, branding, or attribution
-    contained within the Software.
-
-  · Deploying this Software as a hosted service, SaaS product, or API
-    accessible to third parties.
-
-This Software is provided solely for viewing and evaluation purposes.
-No license, right, or permission is granted by the mere availability
-of this source code.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS
-FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHOR
-BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM OR IN
-CONNECTION WITH THE SOFTWARE OR ITS USE.
-
-All rights reserved.
+IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
